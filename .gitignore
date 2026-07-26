@@ -1,0 +1,10 @@
+program/__pycache__/
+program/.antlr/
+program/SimpleLangLexer.py
+program/SimpleLangParser.py
+program/SimpleLangVisitor.py
+program/SimpleLangListener.py
+program/SimpleLang.tokens
+program/SimpleLangLexer.tokens
+program/SimpleLang.interp
+program/SimpleLangLexer.interp
