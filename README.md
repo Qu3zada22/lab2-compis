@@ -12,4 +12,5 @@
 
 ## Video
 
-[Link al video de YouTube (no listado)]()
+https://youtu.be/wcDU-LI7HE8
+
